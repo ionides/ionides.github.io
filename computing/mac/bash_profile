@@ -90,9 +90,9 @@ alias dst='cl ~/"$ddx"/students'
 # Git repo shortcuts
 # p for private; g for public and current; o for old
 alias g='cl ~/git'
-alias g531='cl ~/git/531w26'
-alias p531='cl ~/git/531w26_private'
-alias o531='cl ~/git/531w25'
+alias g531='cl ~/git/531w27'
+alias p531='cl ~/git/531w27_private'
+alias o531='cl ~/git/531w26'
 alias g810='cl ~/git/810f26'
 alias p810='cl ~/git/810f26_private'
 alias o810='cl ~/git/810f25'
