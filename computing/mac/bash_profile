@@ -64,6 +64,9 @@ alias svpypomp='source ~/git/pypomp/.venv/bin/activate'
 
 # Dropbox shortcuts
 ddx='University of Michigan Dropbox/Edward Ionides'
+# different setup on 2026 mac pro
+# ddx='Dropbox-UniversityofMichigan/Edward Ionides'
+
 alias dec='cl ~/"$ddx"/dec'
 alias dd='cd ~/Downloads ; ls'
 alias dx='cl ~/"$ddx"'
@@ -139,10 +142,14 @@ complete -f -X '!*.tex' p
 bg () { grep -e "$*" ~/git/bib/*.bib ; }
 
 # Emacs shortcuts
+# disused setup with mac apps
 # e () { /Applications/Emacs.app/Contents/MacOS/Emacs "$*" & }
-# e () { emacs "$*" -g 120x48+300+100 -font 10x20 & }
+# e () { /Applications/Aquamacs.app/Contents/MacOS/bin/aquamacs "$*" & }
+
+# emacs set up with brew install emacs --cask
 alias enw='emacs -nw'
 # e () { emacs "$*" -font 10x20 & }
+# e () { emacs "$*" -g 120x48+300+100 -font 10x20 & }
 e () { emacs "$*" -g 100x60 & }
 alias et='e'
 complete -f -X "!*.tex" et
